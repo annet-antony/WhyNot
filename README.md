@@ -27,7 +27,7 @@ This saves `spy.csv` and `vix.csv` in the `data` folder. SPY prices are adjusted
 
 ## Draft plan
 
-The product is settled. The other choices are a starting point and can still change.
+The product and the five factors are settled. The other choices are a starting point and can still change.
 
 - **Product (settled):** SPY, a fund that tracks the US stock market, using daily prices from 2015
 - **Decision:** add up the five scores. Buy at +2 or more, sell or stay out at 0 or less, change nothing at +1
@@ -38,10 +38,10 @@ The product is settled. The other choices are a starting point and can still cha
 | Factor | Question it answers |
 |---|---|
 | Trend | Is the price above its 200-day average? |
-| Momentum | Has it risen over the last 3 months? |
-| Pullback (RSI) | Is it temporarily cheap or overheated? |
 | Volatility | Is the market calm or wild? |
+| Bond market worry | Are risky company bonds (HYG) doing better or worse than safe government bonds (IEF)? |
 | Fear gap (bonus factor) | Is expected volatility (VIX) far above what is actually happening? |
+| Pullback (RSI) | Is it temporarily cheap or overheated? |
 
 ## Files
 
