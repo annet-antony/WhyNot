@@ -1,0 +1,15 @@
+# Open the dashboard straight away, without asking for an email first
+[server]
+showEmailPrompt = false
+
+# Don't send usage statistics to Streamlit
+[browser]
+gatherUsageStats = false
+
+# Colours: white page, pale blue cards, slate blue text
+[theme]
+base = "light"
+primaryColor = "#1F9E80"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#C5E2F7"
+textColor = "#2F4B63"
