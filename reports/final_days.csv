@@ -1,0 +1,846 @@
+Date,account,action,reason,buy_and_hold
+2023-08-15,10000.0,BUY,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",10000.0
+2023-08-16,9970.868609743276,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",9931.300297934456
+2023-08-17,9938.77968152062,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",9855.625920945522
+2023-08-18,9940.791095094839,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",9860.369378503216
+2023-08-21,9967.994769411245,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",9924.52300468293
+2023-08-22,9956.596148805776,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",9897.641972481828
+2023-08-23,10003.340838747183,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",10007.87860189843
+2023-08-24,9944.527057008901,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",9869.179787761494
+2023-08-25,9974.029620485464,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",9938.75481673018
+2023-08-28,10000.754474001089,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",10001.77925387818
+2023-08-29,10062.059405641714,HOLD,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading.",10146.35287366577
+2023-08-30,10079.780352907339,HOLD,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading.",10188.1436631454
+2023-08-31,10073.458331422964,SELL,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading.,10173.234625553956
+2023-09-01,10098.300779431986,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",10192.21061484598
+2023-09-05,10098.300779431986,BUY,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",10148.160727615843
+2023-09-06,10072.968330817366,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",10079.938710361384
+2023-09-07,10058.533180670882,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",10048.991446146782
+2023-09-08,10065.592476325179,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",10064.125745794903
+2023-09-11,10096.466865973616,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",10130.316806103858
+2023-09-12,10070.545296149397,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",10074.744009003252
+2023-09-13,10076.024818854476,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",10086.491461243315
+2023-09-14,10116.59067578807,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",10173.459887610632
+2023-09-15,10059.417732672835,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",10050.887821607945
+2023-09-18,10062.167396979476,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",10056.782778496896
+2023-09-19,10052.439003424788,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",10035.926246859512
+2023-09-20,10009.402779059554,HOLD,Total 1. Good: the long-term trend is up.,9943.661643255497
+2023-09-21,9976.01164380406,BUY,"Total 2. Good: the long-term trend is up, bond investors are confident.",9779.308863392327
+2023-09-22,9950.1009648773,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",9757.321703349066
+2023-09-25,9970.979749056987,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",9798.353222957148
+2023-09-26,9897.730969760112,SELL,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading.,9654.402852182599
+2023-09-27,9909.22473239242,BUY,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",9658.255337132734
+2023-09-28,9939.119801968507,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",9714.249151176331
+2023-09-29,9928.122823208741,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",9690.672922055935
+2023-10-02,9926.325185269288,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",9686.818997731636
+2023-10-03,9865.842305630616,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone.",9557.150817100079
+2023-10-04,9898.304189175538,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",9626.74527761998
+2023-10-05,9896.612966031007,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",9623.119494100687
+2023-10-06,9949.904958218507,HOLD,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading.",9737.371257747964
+2023-10-09,9978.983388394288,SELL,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading.,9799.71199216803
+2023-10-10,9983.567993961144,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,9850.719094420205
+2023-10-11,9983.567993961144,STAY OUT,Total 1. Good: the long-term trend is up. Needs 1 more point to buy.,9891.070509735762
+2023-10-12,9983.567993961144,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,9830.769368506184
+2023-10-13,9983.567993961144,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,9781.803298818662
+2023-10-16,9983.567993961144,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,9884.720710610965
+2023-10-17,9983.567993961144,STAY OUT,Total 1. Good: the long-term trend is up. Needs 1 more point to buy.,9884.268027436365
+2023-10-18,9983.567993961144,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,9752.558814240156
+2023-10-19,9983.567993961144,STAY OUT,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: only a few giants are leading. Needs 1 more point to buy.",9666.87071119178
+2023-10-20,9983.567993961144,STAY OUT,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: only a few giants are leading. Needs 1 more point to buy.",9548.084199240599
+2023-10-23,9983.567993961144,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,9531.535714476277
+2023-10-24,9983.567993961144,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,9603.396469617508
+2023-10-25,9983.567993961144,STAY OUT,"Total -2. Bad: the long-term trend is down, only a few giants are leading. Needs 4 more points to buy.",9465.566317788587
+2023-10-26,9983.567993961144,STAY OUT,"Total -2. Bad: the long-term trend is down, only a few giants are leading. Needs 4 more points to buy.",9352.220640177593
+2023-10-27,9983.567993961144,STAY OUT,"Total -2. Bad: the long-term trend is down, only a few giants are leading. Needs 4 more points to buy.",9309.828911984465
+2023-10-30,9983.567993961144,STAY OUT,"Total -2. Bad: the long-term trend is down, only a few giants are leading. Needs 4 more points to buy.",9421.134276717888
+2023-10-31,9983.567993961144,STAY OUT,"Total -2. Bad: the long-term trend is down, only a few giants are leading. Needs 4 more points to buy.",9480.301910793261
+2023-11-01,9983.567993961144,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,9581.406430825917
+2023-11-02,9983.567993961144,STAY OUT,"Total 0. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low, only a few giants are leading. Needs 2 more points to buy.",9765.027392936418
+2023-11-03,9983.567993961144,STAY OUT,Total 0. Good: the long-term trend is up. Bad: fear looks too low. Needs 2 more points to buy.,9854.11889619574
+2023-11-06,9983.567993961144,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low. Needs 1 more point to buy.",9876.788319592772
+2023-11-07,9983.567993961144,STAY OUT,"Total -1. Good: the long-term trend is up. Bad: fear looks too low, only a few giants are leading. Needs 3 more points to buy.",9904.897857642907
+2023-11-08,9983.567993961144,STAY OUT,"Total 0. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low, only a few giants are leading. Needs 2 more points to buy.",9912.152303429824
+2023-11-09,9983.567993961144,STAY OUT,"Total 0. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low, only a few giants are leading. Needs 2 more points to buy.",9834.849274574242
+2023-11-10,9983.567993961144,STAY OUT,"Total 0. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low, only a few giants are leading. Needs 2 more points to buy.",9988.320385757037
+2023-11-13,9983.567993961144,STAY OUT,"Total 0. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low, only a few giants are leading. Needs 2 more points to buy.",9978.79892566171
+2023-11-14,9983.567993961144,STAY OUT,"Total -1. Good: the long-term trend is up. Bad: fear looks too low, only a few giants are leading. Needs 3 more points to buy.",10172.395470416302
+2023-11-15,9983.567993961144,STAY OUT,"Total -1. Good: the long-term trend is up. Bad: fear looks too low, only a few giants are leading. Needs 3 more points to buy.",10193.930666972046
+2023-11-16,9983.567993961144,STAY OUT,"Total -1. Good: the long-term trend is up. Bad: fear looks too low, only a few giants are leading. Needs 3 more points to buy.",10206.399965355391
+2023-11-17,9983.567993961144,STAY OUT,Total 0. Good: the long-term trend is up. Bad: fear looks too low. Needs 2 more points to buy.,10219.094525795412
+2023-11-20,9983.567993961144,STAY OUT,Total 0. Good: the long-term trend is up. Bad: fear looks too low. Needs 2 more points to buy.,10297.758482923124
+2023-11-21,9983.567993961144,STAY OUT,Total 0. Good: the long-term trend is up. Bad: fear looks too low. Needs 2 more points to buy.,10275.314321582768
+2023-11-22,9983.567993961144,STAY OUT,Total 0. Good: the long-term trend is up. Bad: fear looks too low. Needs 2 more points to buy.,10314.98491291872
+2023-11-24,9983.567993961144,BUY,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",10321.332552982272
+2023-11-27,9978.221122502082,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",10302.744475027464
+2023-11-28,9984.275626896613,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",10312.943160666988
+2023-11-29,9979.970695255988,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",10305.691593628399
+2023-11-30,10004.059257267707,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",10346.268271000634
+2023-12-01,10040.396964787238,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10407.478377014824
+2023-12-04,10007.962577580207,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10352.843332182108
+2023-12-05,10006.75176215052,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10350.80373899162
+2023-12-06,9981.989433048957,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10309.092115091016
+2023-12-07,10028.687003849738,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10387.753193470398
+2023-12-08,10055.198905705207,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10432.411935971939
+2023-12-11,10079.288749455207,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10472.99077240542
+2023-12-12,10107.683952091926,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10520.821895564572
+2023-12-13,10193.81377386927,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10665.905773493325
+2023-12-14,10214.135734318488,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10700.137689550338
+2023-12-15,10203.676322697394,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10682.51903009503
+2023-12-18,10239.34923529505,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10742.609303009573
+2023-12-19,10278.12950873255,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10807.933860071758
+2023-12-20,10189.218742130988,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10658.165538926036
+2023-12-21,10249.213920353644,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10759.226158046686
+2023-12-22,10262.049674748176,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10780.847717052275
+2023-12-26,10289.074271916144,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10826.370084052258
+2023-12-27,10300.695365666144,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10845.945572683619
+2023-12-28,10303.126395939582,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10850.0405921804
+2023-12-29,10284.480949162238,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10818.632728233295
+2024-01-02,10248.538444279426,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10758.088332769988
+2024-01-03,10196.380241154426,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried.",10670.228933795112
+2024-01-04,10175.975822209113,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10635.858118131267
+2024-01-05,10184.624564884894,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10650.426743732909
+2024-01-08,10274.887138127082,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",10802.472154806192
+2024-01-09,10265.1583173263,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",10786.084160261164
+2024-01-10,10301.37041449427,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",10847.082678273235
+2024-01-11,10298.533073185676,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",10842.303236361438
+2024-01-12,10302.991386173957,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",10849.813171062477
+2024-01-16,10279.344596623176,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",10809.980650133066
+2024-01-17,10243.6729657638,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",10749.892536279769
+2024-01-18,10300.4249188888,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",10845.49001076069
+2024-01-19,10380.688224552863,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",10980.691865366018
+2024-01-22,10394.470756291144,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",11003.908250945395
+2024-01-23,10413.52208685755,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",11035.999817620434
+2024-01-24,10420.684013127082,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",11048.063932176592
+2024-01-25,10456.357780216926,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",11108.1556444653
+2024-01-26,10447.979484318488,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",11094.042580786585
+2024-01-29,10500.136405705207,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",11181.899820700217
+2024-01-30,10495.00176215052,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",11173.250621348316
+2024-01-31,10386.767936466926,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",10990.93301254338
+2024-02-01,10472.165885685676,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",11134.784066500608
+2024-02-02,10541.755302189582,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",11252.005978735444
+2024-02-05,10517.432182072394,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",11211.034193155172
+2024-02-06,10536.75566840052,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",11243.584200501467
+2024-02-07,10592.42540717005,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",11337.358707603591
+2024-02-08,10595.398612736457,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",11342.367010007476
+2024-02-09,10634.314323185676,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",11407.919707874666
+2024-02-12,10631.341544865363,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",11402.912125157864
+2024-02-13,10538.10704779505,HOLD,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading.",11245.860570741945
+2024-02-14,10598.777274845832,HOLD,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading.",11348.05829545221
+2024-02-15,10645.259513615363,HOLD,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading.",11426.356651542248
+2024-02-16,10611.478873966926,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",11369.45387271404
+2024-02-20,10574.31914496302,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",11306.859088754016
+2024-02-21,10580.399284123176,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",11317.10095561846
+2024-02-22,10719.440971134894,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",11551.313760534802
+2024-02-23,10724.171867130988,SELL,"Total -1. Good: the long-term trend is up. Bad: fear looks too low, only a few giants are leading.",11559.282855594178
+2024-02-26,10726.816665061644,STAY OUT,"Total -1. Good: the long-term trend is up. Bad: fear looks too low, only a few giants are leading. Needs 3 more points to buy.",11516.94438424512
+2024-02-27,10726.816665061644,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low. Needs 1 more point to buy.",11538.341400881114
+2024-02-28,10726.816665061644,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low. Needs 1 more point to buy.",11523.089072551538
+2024-02-29,10726.816665061644,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",11564.515700367658
+2024-03-01,10726.816665061644,BUY,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",11673.08697387643
+2024-03-04,10726.964700477118,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",11660.568017084424
+2024-03-05,10672.606881873602,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",11544.031246951685
+2024-03-06,10699.891366736883,HOLD,Total 1. Good: the long-term trend is up.,11602.525973605356
+2024-03-07,10753.613382117743,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",11717.69965640472
+2024-03-08,10720.807412879461,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",11647.367516625733
+2024-03-11,10716.136239783758,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",11637.35307087921
+2024-03-12,10774.528756873602,HOLD,Total 1. Good: the long-term trend is up.,11762.539760050933
+2024-03-13,10765.928293006415,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",11744.101377009187
+2024-03-14,10755.100168006415,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11720.887150491055
+2024-03-15,10717.55890824079,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11640.403104732875
+2024-03-18,10749.827432410711,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11709.583025493524
+2024-03-19,10780.18015457868,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",11774.655692076998
+2024-03-20,10830.979287879461,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",11883.56305945308
+2024-03-21,10849.297738807196,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11922.835663832668
+2024-03-22,10838.754281775946,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11900.2317319601
+2024-03-25,10823.418802039618,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11867.35426699148
+2024-03-26,10813.194589393133,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11845.434757533929
+2024-03-27,10859.627694861883,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11944.98187472106
+2024-03-28,10858.562875525946,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",11942.699027296843
+2024-04-01,10848.87073685407,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11921.920221864319
+2024-04-02,10813.514840857977,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11846.121339010191
+2024-04-03,10819.584512488836,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",11859.134001140472
+2024-04-04,10752.063821570868,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",11714.377580834045
+2024-04-05,10809.147470252508,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",11836.75821007291
+2024-04-08,10812.235849158758,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",11843.379331227636
+2024-04-09,10818.62610794782,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",11857.079294521262
+2024-04-10,10763.246774451727,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",11738.352516597888
+2024-04-11,10804.567605750555,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",11826.939519212703
+2024-04-12,10728.421945350165,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11663.69217870754
+2024-04-15,10660.264108436102,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11517.56979231941
+2024-04-16,10650.465890662665,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11496.563565768962
+2024-04-17,10620.85901857054,BUY,"Total 2. Good: the long-term trend is up, the market is calm.",11428.523629346257
+2024-04-18,10599.861380623897,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11405.006414566587
+2024-04-19,10566.092093514522,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11305.460017066538
+2024-04-22,10601.410697030147,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",11409.573548789183
+2024-04-23,10647.339896248897,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",11544.965400784167
+2024-04-24,10645.481009530147,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",11539.48570334155
+2024-04-25,10630.610159920772,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",11495.648843487694
+2024-04-26,10667.555960702022,HOLD,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading.",11604.559089612105
+2024-04-29,10681.496878670772,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",11645.654661370489
+2024-04-30,10618.915091561397,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",11461.173673196954
+2024-05-01,10606.289847420772,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",11423.95649512366
+2024-05-02,10642.538382577022,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",11530.811314941779
+2024-05-03,10691.023734139522,HOLD,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low.",11673.738290685671
+2024-05-06,10731.919241952022,SELL,"Total -1. Good: the long-term trend is up. Bad: fear looks too low, only a few giants are leading.",11794.29163442325
+2024-05-07,10737.582359769158,STAY OUT,"Total -1. Good: the long-term trend is up. Bad: fear looks too low, only a few giants are leading. Needs 3 more points to buy.",11807.305016240614
+2024-05-08,10737.582359769158,STAY OUT,Total 0. Good: the long-term trend is up. Bad: fear looks too low. Needs 2 more points to buy.,11808.445000578558
+2024-05-09,10737.582359769158,STAY OUT,Total 0. Good: the long-term trend is up. Bad: fear looks too low. Needs 2 more points to buy.,11876.485656688345
+2024-05-10,10737.582359769158,STAY OUT,Total 0. Good: the long-term trend is up. Bad: fear looks too low. Needs 2 more points to buy.,11891.784044991171
+2024-05-13,10737.582359769158,BUY,"Total 2. Good: the long-term trend is up, the market is calm.",11893.381030626206
+2024-05-14,10756.262577188376,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",11947.94842487321
+2024-05-15,10818.999393594626,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",12095.89881644971
+2024-05-16,10808.446720254782,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",12071.01275684001
+2024-05-17,10815.805423868063,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",12088.366571449129
+2024-05-20,10821.711795938376,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",12102.29539523484
+2024-05-21,10834.297855508688,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",12131.976729872142
+2024-05-22,10819.48401273525,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",12097.041679535982
+2024-05-23,10782.016361368063,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",12008.682817726174
+2024-05-24,10815.708988321188,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",12088.139150331204
+2024-05-28,10819.290531289938,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",12096.585397925972
+2024-05-29,10783.371952188376,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",12011.879667744573
+2024-05-30,10749.582889688376,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",11932.19591402162
+2024-05-31,10795.667179239157,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",12040.875140592698
+2024-06-03,10799.830997598532,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",12050.694551139988
+2024-06-04,10805.542972696188,SELL,"Total 0. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried, only a few giants are leading.",12064.164934254442
+2024-06-05,10826.016338910273,STAY OUT,"Total 0. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried, only a few giants are leading. Needs 2 more points to buy.",12207.549630982512
+2024-06-06,10826.016338910273,STAY OUT,"Total 0. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried, only a few giants are leading. Needs 2 more points to buy.",12207.320770490423
+2024-06-07,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12192.477944110527
+2024-06-10,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12230.152123480913
+2024-06-11,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12259.606037000292
+2024-06-12,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12360.296017273697
+2024-06-13,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12385.181357196314
+2024-06-14,10826.016338910273,STAY OUT,"Total 0. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried, only a few giants are leading. Needs 2 more points to buy.",12392.716480945224
+2024-06-17,10826.016338910273,STAY OUT,"Total 0. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried, only a few giants are leading. Needs 2 more points to buy.",12491.351034912335
+2024-06-18,10826.016338910273,STAY OUT,"Total 0. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried, only a few giants are leading. Needs 2 more points to buy.",12523.086356481766
+2024-06-20,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12489.068187488117
+2024-06-21,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12472.323947837484
+2024-06-24,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12431.77965638394
+2024-06-25,10826.016338910273,STAY OUT,"Total 0. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried, only a few giants are leading. Needs 2 more points to buy.",12479.651801706768
+2024-06-26,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12495.227269536177
+2024-06-27,10826.016338910273,STAY OUT,"Total 0. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried, only a few giants are leading. Needs 2 more points to buy.",12514.927983719812
+2024-06-28,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12465.678357321969
+2024-07-01,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12491.33520179653
+2024-07-02,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12575.400410474916
+2024-07-03,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12631.520169757869
+2024-07-05,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12704.358259956503
+2024-07-08,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12719.018285817563
+2024-07-09,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12731.385388635259
+2024-07-10,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12857.366612345548
+2024-07-11,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12746.500256732166
+2024-07-12,10826.016338910273,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",12826.900818788828
+2024-07-15,10826.016338910273,BUY,"Total 2. Good: the long-term trend is up, the market is calm.",12862.177000801872
+2024-07-16,10845.930318153587,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",12938.44943775598
+2024-07-17,10753.620259559837,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",12757.039354361492
+2024-07-18,10719.285757364783,BUY,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",12659.000701298306
+2024-07-19,10683.28787435761,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",12574.93837136825
+2024-07-22,10738.26346029511,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, most companies are joining in.",12704.585681074426
+2024-07-23,10729.813142912297,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",12684.657545772867
+2024-07-24,10612.901620068795,BUY,"Total 3. Good: the long-term trend is up, bond investors are confident, most companies are joining in.",12397.191495221321
+2024-07-25,10584.835199653058,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",12332.598140234482
+2024-07-26,10637.547601996808,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",12470.720485018708
+2024-07-29,10640.344171821027,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",12478.048338887993
+2024-07-30,10616.21764594212,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",12414.829586227843
+2024-07-31,10693.231256781964,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried.",12616.628404656392
+2024-08-01,10625.047357856183,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried.",12437.966086541115
+2024-08-02,10504.558571705256,STAY OUT,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried. Needs 1 more point to buy.",12206.390934780435
+2024-08-05,10504.558571705256,BUY,"Total 2. Good: the long-term trend is up, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",11850.894303738249
+2024-08-06,10517.52741434773,HOLD,"Total 2. Good: the long-term trend is up, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",11960.152878410365
+2024-08-07,10500.578561808668,HOLD,"Total 2. Good: the long-term trend is up, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",11880.212916086206
+2024-08-08,10558.807321574293,SELL,"Total 0. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, bond investors are worried.",12154.851264087554
+2024-08-09,10553.441221622146,STAY OUT,"Total -1. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, bond investors are worried, fear looks too low. Needs 3 more points to buy.",12208.449239835056
+2024-08-12,10553.441221622146,STAY OUT,"Total -1. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, bond investors are worried, fear looks too low. Needs 3 more points to buy.",12214.865969858483
+2024-08-13,10553.441221622146,STAY OUT,"Total -1. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, bond investors are worried, fear looks too low. Needs 3 more points to buy.",12415.746467570356
+2024-08-14,10553.441221622146,STAY OUT,"Total -2. Good: the long-term trend is up. Bad: the market is wild, bond investors are worried, fear looks too low. Needs 4 more points to buy.",12454.916156697213
+2024-08-15,10553.441221622146,STAY OUT,"Total -2. Good: the long-term trend is up. Bad: the market is wild, bond investors are worried, fear looks too low. Needs 4 more points to buy.",12668.39693584136
+2024-08-16,10553.441221622146,STAY OUT,"Total -2. Good: the long-term trend is up. Bad: the market is wild, bond investors are worried, fear looks too low. Needs 4 more points to buy.",12696.79722747264
+2024-08-19,10553.441221622146,STAY OUT,"Total -2. Good: the long-term trend is up. Bad: the market is wild, bond investors are worried, fear looks too low. Needs 4 more points to buy.",12818.195483844527
+2024-08-20,10553.441221622146,STAY OUT,"Total -2. Good: the long-term trend is up. Bad: the market is wild, bond investors are worried, fear looks too low. Needs 4 more points to buy.",12797.353345948784
+2024-08-21,10553.441221622146,STAY OUT,"Total -2. Good: the long-term trend is up. Bad: the market is wild, bond investors are worried, fear looks too low. Needs 4 more points to buy.",12841.333423531965
+2024-08-22,10553.441221622146,STAY OUT,"Total -2. Good: the long-term trend is up. Bad: the market is wild, bond investors are worried, fear looks too low. Needs 4 more points to buy.",12740.545565815406
+2024-08-23,10553.441221622146,STAY OUT,"Total -2. Good: the long-term trend is up. Bad: the market is wild, bond investors are worried, fear looks too low. Needs 4 more points to buy.",12875.921584694584
+2024-08-26,10553.441221622146,STAY OUT,"Total -2. Good: the long-term trend is up. Bad: the market is wild, bond investors are worried, fear looks too low. Needs 4 more points to buy.",12845.224051897449
+2024-08-27,10553.441221622146,STAY OUT,"Total -2. Good: the long-term trend is up. Bad: the market is wild, fear looks too low, only a few giants are leading. Needs 4 more points to buy.",12862.86214290397
+2024-08-28,10553.441221622146,STAY OUT,Total 0. Good: the long-term trend is up. Bad: fear looks too low. Needs 2 more points to buy.,12788.19029002031
+2024-08-29,10553.441221622146,STAY OUT,Total 0. Good: the long-term trend is up. Bad: fear looks too low. Needs 2 more points to buy.,12789.33603185491
+2024-08-30,10553.441221622146,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low. Needs 1 more point to buy.",12911.422309077225
+2024-09-03,10553.441221622146,BUY,"Total 2. Good: the long-term trend is up, bond investors are confident.",12645.716717138099
+2024-09-04,10557.131336619655,HOLD,Total 1. Good: the long-term trend is up.,12619.832451545615
+2024-09-05,10546.719715525905,HOLD,Total 1. Good: the long-term trend is up.,12589.140676245135
+2024-09-06,10474.844715525905,HOLD,Total 1. Good: the long-term trend is up.,12377.264799293926
+2024-09-09,10521.854481150905,HOLD,Total 1. Good: the long-term trend is up.,12515.841986313997
+2024-09-10,10540.347645213405,HOLD,Total 1. Good: the long-term trend is up.,12570.356843404012
+2024-09-11,10584.095203807155,HOLD,Total 1. Good: the long-term trend is up.,12699.317571633928
+2024-09-12,10620.382801463405,HOLD,Total 1. Good: the long-term trend is up.,12806.28754138517
+2024-09-13,10643.071278025905,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",12873.169501292881
+2024-09-16,10649.520985057155,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",12892.182194626092
+2024-09-17,10651.308094432155,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",12897.45030406659
+2024-09-18,10638.333485057155,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",12859.203253778902
+2024-09-19,10712.770496775905,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",13078.631526968991
+2024-09-20,10705.102039744655,HOLD,Total 1. Good: the long-term trend is up.,13056.02615572226
+2024-09-23,10716.169422557155,HOLD,Total 1. Good: the long-term trend is up.,13088.651010525087
+2024-09-24,10728.874012400905,HOLD,Total 1. Good: the long-term trend is up.,13126.102086900044
+2024-09-25,10719.052723338405,HOLD,Total 1. Good: the long-term trend is up.,13097.150514963925
+2024-09-26,10736.667957713405,HOLD,Total 1. Good: the long-term trend is up.,13149.07737730694
+2024-09-27,10730.199207713405,HOLD,Total 1. Good: the long-term trend is up.,13130.008548381331
+2024-09-30,10748.048328807155,HOLD,Total 1. Good: the long-term trend is up.,13182.624870948935
+2024-10-01,10707.985340525905,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",13064.525660161098
+2024-10-02,10709.855945994655,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",13070.039902583652
+2024-10-03,10701.750477244655,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13046.14629146008
+2024-10-04,10741.966785838405,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone. Bad: only a few giants are leading.",13164.697465735435
+2024-10-07,10701.594715525905,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13045.68713110174
+2024-10-08,10743.448719432155,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone. Bad: only a few giants are leading.",13169.06596632339
+2024-10-09,10774.391590525905,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13260.280546474716
+2024-10-10,10766.520008494655,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13237.076395575732
+2024-10-11,10793.409168650905,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13316.341291416942
+2024-10-14,10830.353504588405,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13425.24721941886
+2024-10-15,10794.968738963405,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13320.938652496983
+2024-10-16,10814.609363963405,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13378.836038872563
+2024-10-17,10814.999012400905,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13379.984659455493
+2024-10-18,10832.458485057155,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13431.45236144017
+2024-10-21,10824.975086619655,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13409.392513001621
+2024-10-22,10822.560047557155,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone. Bad: only a few giants are leading.",13402.273368386128
+2024-10-23,10781.016102244655,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13279.808535758662
+2024-10-24,10790.759754588405,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13308.531247202694
+2024-10-25,10789.199695994655,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone. Bad: only a few giants are leading.",13303.932446748488
+2024-10-28,10803.152332713405,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone. Bad: only a few giants are leading.",13345.062563486808
+2024-10-29,10810.478992869655,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone. Bad: only a few giants are leading.",13366.66037281869
+2024-10-30,10796.761219432155,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone. Bad: only a few giants are leading.",13326.222595053287
+2024-10-31,10708.141590525905,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13064.986259893602
+2024-11-01,10726.847156932155,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13120.127244744986
+2024-11-04,10717.260731150905,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13091.868011781786
+2024-11-05,10770.962391307155,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",13250.171821720447
+2024-11-06,10882.729969432155,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",13579.644567876234
+2024-11-07,10918.350086619655,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",13684.646913145192
+2024-11-08,10938.457996775905,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",13743.921780595789
+2024-11-11,10942.900867869655,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",13757.018646114668
+2024-11-12,10928.403797557155,HOLD,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading.",13714.283627183408
+2024-11-13,10930.664051463405,HOLD,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading.",13720.946490188891
+2024-11-14,10900.734363963405,HOLD,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading.",13632.718611428012
+2024-11-15,10841.499500682155,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",13458.103813462103
+2024-11-18,10860.205555369655,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",13513.246237687652
+2024-11-19,10876.962391307155,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",13562.64268025023
+2024-11-20,10878.521473338405,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",13567.238601956107
+2024-11-21,10903.228504588405,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",13640.070934658086
+2024-11-22,10917.570301463405,HOLD,"Total 3. Good: the long-term trend is up, bond investors are confident, most companies are joining in.",13682.34823260517
+2024-11-25,10933.313953807155,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",13728.757973777303
+2024-11-26,10957.631824900905,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: fear looks too low.",13800.443125270516
+2024-11-27,10943.446278025905,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: fear looks too low.",13758.626427055935
+2024-11-29,10972.440906932155,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",13844.097904292617
+2024-12-02,10980.858387400905,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",13868.911275507033
+2024-12-03,10983.041004588405,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",13875.34527802043
+2024-12-04,11012.268543650905,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",13961.503336733374
+2024-12-05,11004.474110057155,SELL,"Total 0. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried, only a few giants are leading.",13938.526606952313
+2024-12-06,11008.186950824265,BUY,"Total 2. Good: the long-term trend is up, the market is calm.",13964.950637856324
+2024-12-09,10966.215424540573,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",13893.036625871022
+2024-12-10,10942.402985575729,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",13849.839567833096
+2024-12-11,11001.42428684526,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",13956.907415027496
+2024-12-12,10961.782380106979,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",13884.99484241636
+2024-12-13,10960.262116435104,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",13882.237001518
+2024-12-16,10992.939850810104,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",13941.516187091089
+2024-12-17,10961.274567606979,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",13884.073642951354
+2024-12-18,10895.962247493404,STAY OUT,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: only a few giants are leading. Needs 1 more point to buy.",13470.282358264305
+2024-12-19,10895.962247493404,STAY OUT,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: only a few giants are leading. Needs 1 more point to buy.",13466.141278794274
+2024-12-20,10895.962247493404,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,13627.886632359228
+2024-12-23,10895.962247493404,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,13709.494829339545
+2024-12-24,10895.962247493404,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13861.87417521889
+2024-12-26,10895.962247493404,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13862.79969280639
+2024-12-27,10895.962247493404,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13716.870182556244
+2024-12-30,10895.962247493404,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13560.339681587717
+2024-12-31,10895.962247493404,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13511.005132114193
+2025-01-02,10895.962247493404,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13477.810285142394
+2025-01-03,10895.962247493404,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13646.3278941493
+2025-01-06,10895.962247493404,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13724.939314120023
+2025-01-07,10895.962247493404,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13569.790612349005
+2025-01-08,10895.962247493404,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13589.61799145908
+2025-01-10,10895.962247493404,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13382.139402579107
+2025-01-13,10895.962247493404,BUY,"Total 2. Good: the long-term trend is up, bond investors are confident.",13402.88654178002
+2025-01-14,10881.520984452152,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",13421.329242944259
+2025-01-15,10943.634387772465,HOLD,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low.",13665.462934286457
+2025-01-16,10936.947742264652,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident, most companies are joining in. Bad: fear looks too low.",13639.18140142469
+2025-01-17,10971.788318436527,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident, most companies are joining in. Bad: fear looks too low.",13776.12058064605
+2025-01-21,11003.870593827152,HOLD,"Total 3. Good: the long-term trend is up, bond investors are confident, most companies are joining in.",13902.218393663628
+2025-01-22,11023.753650467777,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",13980.367774527685
+2025-01-23,11043.167957108402,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",14056.674756461729
+2025-01-24,11032.727649491215,HOLD,"Total 3. Good: the long-term trend is up, bond investors are confident, most companies are joining in.",14015.639638418237
+2025-01-27,10982.28648738184,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",13817.383119807466
+2025-01-28,11012.49303035059,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",13936.108458356674
+2025-01-29,10996.596912186527,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",13873.629544016856
+2025-01-30,11015.542102616215,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",13948.092687646727
+2025-01-31,10996.65660456934,HOLD,Total 1. Good: the long-term trend is up.,13873.8641620056
+2025-02-03,10972.901599686527,HOLD,Total 1. Good: the long-term trend is up.,13780.496278104825
+2025-02-04,10996.42222956934,HOLD,Total 1. Good: the long-term trend is up.,13872.942962540596
+2025-02-05,11010.732654374027,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",13929.189386749986
+2025-02-06,11023.049793045902,HOLD,Total 1. Good: the long-term trend is up.,13977.60129738434
+2025-02-07,10990.497669022465,HOLD,Total 1. Good: the long-term trend is up.,13849.656767314258
+2025-02-10,11014.427722733402,HOLD,Total 1. Good: the long-term trend is up.,13943.71267206546
+2025-02-11,11017.12633113184,HOLD,Total 1. Good: the long-term trend is up.,13954.319420280497
+2025-02-12,11005.688464920902,SELL,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading.,13909.363447014077
+2025-02-13,11010.484626134445,BUY,"Total 2. Good: the long-term trend is up, the market is calm.",14056.2112779809
+2025-02-14,11006.222836850673,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",14055.523257130473
+2025-02-18,11020.220395444423,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",14096.785796291888
+2025-02-19,11031.483090756923,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",14129.986400760343
+2025-02-20,11011.540707944423,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",14071.199481151367
+2025-02-21,10929.896176694423,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried.",13830.524605925431
+2025-02-24,10908.545590756923,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried.",13767.586531227274
+2025-02-25,10897.087866294463,BUY,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: bond investors are worried.",13699.11838099076
+2025-02-26,10882.23716789639,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: bond investors are worried.",13706.036013223284
+2025-02-27,10798.744370044828,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",13487.25977652952
+2025-02-28,10791.62386166428,STAY OUT,Total 0. Good: the long-term trend is up. Bad: bond investors are worried. Needs 2 more points to buy.,13697.736581793251
+2025-03-03,10791.62386166428,BUY,"Total 2. Good: the long-term trend is up, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",13457.754045540232
+2025-03-04,10770.13814699541,HOLD,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: bond investors are worried.",13298.454188680034
+2025-03-05,10812.56411135088,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried.",13441.38548254642
+2025-03-06,10741.74038088213,HOLD,"Total 2. Good: the long-term trend is up, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",13202.783306116746
+2025-03-07,10763.70552980791,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried.",13276.782971265786
+2025-03-10,10681.968625499607,STAY OUT,"Total 0. Good: fear looks overdone, most companies are joining in. Bad: the long-term trend is down, bond investors are worried. Needs 2 more points to buy.",12923.151769140237
+2025-03-11,10681.968625499607,STAY OUT,"Total 0. Good: fear looks overdone, most companies are joining in. Bad: the long-term trend is down, bond investors are worried. Needs 2 more points to buy.",12815.722639030655
+2025-03-12,10681.968625499607,STAY OUT,"Total -1. Good: most companies are joining in. Bad: the long-term trend is down, bond investors are worried. Needs 3 more points to buy.",12883.730189534668
+2025-03-13,10681.968625499607,STAY OUT,"Total -1. Good: most companies are joining in. Bad: the long-term trend is down, bond investors are worried. Needs 3 more points to buy.",12711.981185529421
+2025-03-14,10681.968625499607,STAY OUT,"Total -1. Good: most companies are joining in. Bad: the long-term trend is down, bond investors are worried. Needs 3 more points to buy.",12974.559017410022
+2025-03-17,10681.968625499607,STAY OUT,"Total -1. Good: most companies are joining in. Bad: the long-term trend is down, bond investors are worried. Needs 3 more points to buy.",13074.60703680625
+2025-03-18,10681.968625499607,STAY OUT,"Total -1. Good: most companies are joining in. Bad: the long-term trend is down, bond investors are worried. Needs 3 more points to buy.",12933.295038874443
+2025-03-19,10681.968625499607,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",13074.146437073747
+2025-03-20,10681.968625499607,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",13036.341274654429
+2025-03-21,10681.968625499607,STAY OUT,"Total -2. Good: most companies are joining in. Bad: the long-term trend is down, bond investors are worried, fear looks too low. Needs 4 more points to buy.",13040.64068528251
+2025-03-24,10681.968625499607,STAY OUT,"Total 0. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, fear looks too low. Needs 2 more points to buy.",13274.180582777146
+2025-03-25,10681.968625499607,STAY OUT,"Total -1. Good: the long-term trend is up. Bad: the market is wild, fear looks too low. Needs 3 more points to buy.",13306.088629246266
+2025-03-26,10681.968625499607,STAY OUT,"Total -2. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, fear looks too low. Needs 4 more points to buy.",13147.236417751094
+2025-03-27,10681.968625499607,STAY OUT,"Total -2. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, fear looks too low. Needs 4 more points to buy.",13112.32151865323
+2025-03-28,10681.968625499607,STAY OUT,"Total -2. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried. Needs 4 more points to buy.",12848.261131383637
+2025-03-31,10681.968625499607,STAY OUT,"Total -1. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild. Needs 3 more points to buy.",12934.509870668919
+2025-04-01,10681.968625499607,STAY OUT,"Total -2. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried. Needs 4 more points to buy.",12971.042626327197
+2025-04-02,10681.968625499607,STAY OUT,"Total -1. Good: most companies are joining in. Bad: the long-term trend is down, bond investors are worried. Needs 3 more points to buy.",13053.128695529986
+2025-04-03,10681.968625499607,STAY OUT,"Total -2. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried. Needs 4 more points to buy.",12409.862305987635
+2025-04-04,10681.968625499607,STAY OUT,"Total -1. Good: fear looks overdone, most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried. Needs 3 more points to buy.",11683.349711666255
+2025-04-07,10681.968625499607,STAY OUT,"Total -2. Good: fear looks overdone. Bad: the long-term trend is down, the market is wild, bond investors are worried. Needs 4 more points to buy.",11662.539959689202
+2025-04-08,10681.968625499607,STAY OUT,"Total -2. Good: fear looks overdone. Bad: the long-term trend is down, the market is wild, bond investors are worried. Needs 4 more points to buy.",11479.871143588232
+2025-04-09,10681.968625499607,STAY OUT,"Total -5. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low, only a few giants are leading. Needs 7 more points to buy.",12685.480867794717
+2025-04-10,10681.968625499607,STAY OUT,"Total -4. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 6 more points to buy.",12129.614716868902
+2025-04-11,10681.968625499607,STAY OUT,"Total -4. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 6 more points to buy.",12346.04045555274
+2025-04-14,10681.968625499607,STAY OUT,"Total -5. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low, only a few giants are leading. Needs 7 more points to buy.",12465.81653724172
+2025-04-15,10681.968625499607,STAY OUT,"Total -5. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low, only a few giants are leading. Needs 7 more points to buy.",12430.900198769692
+2025-04-16,10681.968625499607,STAY OUT,"Total -4. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 6 more points to buy.",12154.587858615529
+2025-04-17,10681.968625499607,STAY OUT,"Total -4. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 6 more points to buy.",12171.92799917009
+2025-04-21,10681.968625499607,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",11882.203570555115
+2025-04-22,10681.968625499607,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",12191.35091414006
+2025-04-23,10681.968625499607,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",12380.264455051849
+2025-04-24,10681.968625499607,STAY OUT,"Total -3. Bad: the long-term trend is down, the market is wild, fear looks too low. Needs 5 more points to buy.",12640.851632463538
+2025-04-25,10681.968625499607,STAY OUT,"Total -4. Bad: the long-term trend is down, the market is wild, fear looks too low, only a few giants are leading. Needs 6 more points to buy.",12732.18855941881
+2025-04-28,10681.968625499607,STAY OUT,"Total -4. Bad: the long-term trend is down, the market is wild, fear looks too low, only a few giants are leading. Needs 6 more points to buy.",12737.042129100057
+2025-04-29,10681.968625499607,STAY OUT,"Total -4. Bad: the long-term trend is down, the market is wild, fear looks too low, only a few giants are leading. Needs 6 more points to buy.",12817.27716312785
+2025-04-30,10681.968625499607,STAY OUT,"Total -4. Bad: the long-term trend is down, the market is wild, fear looks too low, only a few giants are leading. Needs 6 more points to buy.",12822.366790172005
+2025-05-01,10681.968625499607,STAY OUT,"Total -4. Bad: the long-term trend is down, the market is wild, fear looks too low, only a few giants are leading. Needs 6 more points to buy.",12913.237359898118
+2025-05-02,10681.968625499607,STAY OUT,"Total -3. Good: bond investors are confident. Bad: the long-term trend is down, the market is wild, fear looks too low, only a few giants are leading. Needs 5 more points to buy.",13104.921696075742
+2025-05-05,10681.968625499607,STAY OUT,"Total -3. Good: bond investors are confident. Bad: the long-term trend is down, the market is wild, fear looks too low, only a few giants are leading. Needs 5 more points to buy.",13029.774849717938
+2025-05-06,10681.968625499607,STAY OUT,"Total -3. Good: bond investors are confident. Bad: the long-term trend is down, the market is wild, fear looks too low, only a few giants are leading. Needs 5 more points to buy.",12920.866042967693
+2025-05-07,10681.968625499607,STAY OUT,"Total -2. Good: bond investors are confident. Bad: the long-term trend is down, the market is wild, fear looks too low. Needs 4 more points to buy.",12975.20529640969
+2025-05-08,10681.968625499607,STAY OUT,"Total -1. Good: bond investors are confident, most companies are joining in. Bad: the long-term trend is down, the market is wild, fear looks too low. Needs 3 more points to buy.",13065.613827029136
+2025-05-09,10681.968625499607,STAY OUT,"Total -1. Good: bond investors are confident. Bad: the long-term trend is down, the market is wild. Needs 3 more points to buy.",13048.967464821657
+2025-05-12,10681.968625499607,STAY OUT,"Total 0. Good: the long-term trend is up, bond investors are confident. Bad: the market is wild, fear looks too low. Needs 2 more points to buy.",13480.198206880588
+2025-05-13,10681.968625499607,STAY OUT,"Total 0. Good: the long-term trend is up, bond investors are confident. Bad: the market is wild, fear looks too low. Needs 2 more points to buy.",13569.224938302526
+2025-05-14,10681.968625499607,STAY OUT,"Total -1. Good: the long-term trend is up, bond investors are confident. Bad: the market is wild, fear looks too low, only a few giants are leading. Needs 3 more points to buy.",13586.565078857086
+2025-05-15,10681.968625499607,STAY OUT,"Total 0. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low, only a few giants are leading. Needs 2 more points to buy.",13652.927424691567
+2025-05-16,10681.968625499607,STAY OUT,"Total 0. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low, only a few giants are leading. Needs 2 more points to buy.",13739.4064638431
+2025-05-19,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13754.432090741833
+2025-05-20,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13708.187877598568
+2025-05-21,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13477.195672374337
+2025-05-22,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13482.512720536413
+2025-05-23,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13390.486333356552
+2025-05-27,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13668.88288730029
+2025-05-28,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13589.800791977916
+2025-05-29,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13643.444827698668
+2025-05-30,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13628.186022185355
+2025-06-02,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13704.953603851902
+2025-06-03,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13783.105863464285
+2025-06-04,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13779.408111236788
+2025-06-05,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13712.814026161892
+2025-06-06,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13853.629440007095
+2025-06-09,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",13866.116010880407
+2025-06-10,10681.968625499607,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,13944.733188347785
+2025-06-11,10681.968625499607,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,13904.961840820348
+2025-06-12,10681.968625499607,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,13960.225172475679
+2025-06-13,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: only a few giants are leading. Needs 1 more point to buy.",13804.146634994671
+2025-06-16,10681.968625499607,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,13935.482330595303
+2025-06-17,10681.968625499607,STAY OUT,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: only a few giants are leading. Needs 1 more point to buy.",13816.402906001733
+2025-06-18,10681.968625499607,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,13814.321570960486
+2025-06-20,10681.968625499607,BUY,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",13781.87663792817
+2025-06-23,10724.561721660706,HOLD,Total 1. Good: the long-term trend is up.,13918.00688886932
+2025-06-24,10783.240798809144,SELL,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading.,14071.763715823683
+2025-06-25,10790.551484566768,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",14079.648607494462
+2025-06-26,10790.551484566768,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",14189.806791019122
+2025-06-27,10790.551484566768,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",14260.303019452813
+2025-06-30,10790.551484566768,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",14328.487612979008
+2025-07-01,10790.551484566768,BUY,"Total 2. Good: the long-term trend is up, the market is calm.",14323.849949422372
+2025-07-02,10816.230243792765,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",14388.78299671193
+2025-07-03,10859.508686175577,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",14502.185529602406
+2025-07-07,10818.266010394327,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",14394.117317363976
+2025-07-08,10815.25685512089,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",14386.232425693197
+2025-07-09,10848.180133929483,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",14472.501316216774
+2025-07-10,10863.757648577921,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",14513.319088761493
+2025-07-11,10844.285480609171,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",14462.296153393514
+2025-07-14,10854.818073382608,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",14489.894713615406
+2025-07-15,10831.18703090214,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone. Bad: only a few giants are leading.",14427.974276451247
+2025-07-16,10849.596820941202,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",14476.213462185913
+2025-07-17,10883.404499163858,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone. Bad: only a few giants are leading.",14564.799745113645
+2025-07-18,10879.334613909952,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone. Bad: only a few giants are leading.",14554.135421932046
+2025-07-21,10889.866657366983,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",14581.732542779773
+2025-07-22,10890.66261683964,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone.",14583.818195943511
+2025-07-23,10938.012592425577,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",14707.889370138078
+2025-07-24,10939.871479144327,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",14712.760212309295
+2025-07-25,10963.589313616983,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",14774.908070591377
+2025-07-28,10962.174274554483,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",14771.20024274473
+2025-07-29,10947.305927386515,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone.",14732.240702245828
+2025-07-30,10940.225238909952,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",14713.687169270956
+2025-07-31,10919.161701312296,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",14658.494366949664
+2025-08-01,10827.469806781046,HOLD,"Total 1. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: bond investors are worried, only a few giants are leading.",14418.23403148298
+2025-08-04,10911.106525531046,SELL,"Total 0. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried, only a few giants are leading.",14637.387384207732
+2025-08-05,10913.797894099713,STAY OUT,"Total 0. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried, only a few giants are leading. Needs 2 more points to buy.",14563.176131056574
+2025-08-06,10913.797894099713,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",14674.72618939789
+2025-08-07,10913.797894099713,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",14662.433934036726
+2025-08-08,10913.797894099713,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",14776.764863263026
+2025-08-11,10913.797894099713,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",14747.544128358228
+2025-08-12,10913.797894099713,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",14904.548183426732
+2025-08-13,10913.797894099713,BUY,"Total 2. Good: the long-term trend is up, the market is calm.",14955.568240046383
+2025-08-14,10928.262619038447,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",14956.961554237205
+2025-08-15,10916.383224507197,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",14921.943020199527
+2025-08-18,10915.281662007197,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",14918.695792085384
+2025-08-19,10887.825607319697,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",14837.759782839688
+2025-08-20,10874.451095600947,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",14798.333885111626
+2025-08-21,10854.310958882197,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",14738.964018966202
+2025-08-22,10931.094162007197,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",14965.30848501465
+2025-08-25,10908.751388569697,HOLD,Total 1. Good: the long-term trend is up.,14899.445602015103
+2025-08-26,10929.913986225947,HOLD,Total 1. Good: the long-term trend is up.,14961.829517660091
+2025-08-27,10941.478927632197,HOLD,Total 1. Good: the long-term trend is up.,14995.921094736106
+2025-08-28,10959.494064350947,HOLD,Total 1. Good: the long-term trend is up.,15049.026804519495
+2025-08-29,10929.048751850947,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",14959.278946641358
+2025-09-02,10891.444259663447,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",14848.426984769616
+2025-09-03,10918.743087788447,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",14928.899515534482
+2025-09-04,10961.067306538447,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",15053.664468076131
+2025-09-05,10946.277267475947,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",15010.065824646428
+2025-09-08,10958.786544819697,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",15046.941151355757
+2025-09-09,10970.586837788447,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",15081.726506778854
+2025-09-10,10985.376876850947,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried.",15125.325150208555
+2025-09-11,11028.017013569697,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",15251.021377834359
+2025-09-12,11026.285079975947,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",15245.9159176744
+2025-09-15,11053.820236225947,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",15327.085105534676
+2025-09-16,11046.661056538447,SELL,"Total 0. Good: the long-term trend is up, the market is calm. Bad: bond investors are worried, only a few giants are leading.",15305.981001541071
+2025-09-17,11044.1440084192,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",15286.965429459533
+2025-09-18,11044.1440084192,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",15358.394372351542
+2025-09-19,11044.1440084192,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",15434.460978800187
+2025-09-22,11044.1440084192,BUY,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",15507.481869517658
+2025-09-23,11002.454772551679,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",15423.065453543239
+2025-09-24,10979.567199309491,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",15373.997188290068
+2025-09-25,10935.10162808566,BUY,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",15303.069147607155
+2025-09-26,10958.534506674852,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",15390.741427940704
+2025-09-29,10980.544516440477,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",15433.996060945192
+2025-09-30,11010.127768393602,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",15492.133822806172
+2025-10-01,11036.990073081102,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",15544.92430964763
+2025-10-02,11046.100668784227,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",15562.828684874507
+2025-10-03,11045.983481284227,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",15562.598385008254
+2025-10-06,11074.382407065477,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone. Bad: only a few giants are leading.",15618.408678845932
+2025-10-07,11044.917075034227,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",15560.502656225368
+2025-10-08,11092.132651206102,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",15653.291911712186
+2025-10-09,11069.057700034227,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",15607.944428673138
+2025-10-10,10854.400961752977,HOLD,"Total 1. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: bond investors are worried, only a few giants are leading.",15186.09552741562
+2025-10-13,10972.970541831102,SELL,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading.,15419.111492714537
+2025-10-14,10899.621151164807,BUY,"Total 2. Good: the long-term trend is up, fear looks overdone.",15400.275842403507
+2025-10-15,10885.929937613302,HOLD,Total 1. Good: the long-term trend is up.,15468.647554571031
+2025-10-16,10854.660223257833,HOLD,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: bond investors are worried.",15363.30119887686
+2025-10-17,10880.544927847677,SELL,Total 0. Good: the long-term trend is up. Bad: bond investors are worried.,15450.505682607083
+2025-10-20,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: bond investors are worried. Needs 2 more points to buy.,15611.200293032267
+2025-10-21,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: bond investors are worried. Needs 2 more points to buy.,15610.967114417686
+2025-10-22,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: bond investors are worried. Needs 2 more points to buy.,15529.805123428232
+2025-10-23,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: bond investors are worried. Needs 2 more points to buy.,15621.896282445476
+2025-10-24,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: bond investors are worried. Needs 2 more points to buy.,15749.567331424383
+2025-10-27,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,15935.376142264273
+2025-10-28,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,15977.700939558772
+2025-10-29,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,15985.377121975762
+2025-10-30,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,15809.567643453673
+2025-10-31,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,15861.426855210975
+2025-11-03,10898.467423555838,STAY OUT,"Total -1. Good: the long-term trend is up. Bad: bond investors are worried, only a few giants are leading. Needs 3 more points to buy.",15891.191673549794
+2025-11-04,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,15702.825094820351
+2025-11-05,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,15757.243513841373
+2025-11-06,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,15588.177503277955
+2025-11-07,10898.467423555838,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",15603.524110615277
+2025-11-10,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,15847.00864420948
+2025-11-11,10898.467423555838,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",15883.286630640718
+2025-11-12,10898.467423555838,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",15892.124388008111
+2025-11-13,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,15628.409450537896
+2025-11-14,10898.467423555838,STAY OUT,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading. Needs 2 more points to buy.,15625.850243274177
+2025-11-17,10898.467423555838,STAY OUT,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: only a few giants are leading. Needs 1 more point to buy.",15480.27337969423
+2025-11-18,10898.467423555838,STAY OUT,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: only a few giants are leading. Needs 1 more point to buy.",15350.277741440348
+2025-11-19,10898.467423555838,STAY OUT,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: only a few giants are leading. Needs 1 more point to buy.",15409.577078251732
+2025-11-20,10898.467423555838,STAY OUT,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: only a few giants are leading. Needs 1 more point to buy.",15174.701441532838
+2025-11-21,10898.467423555838,BUY,"Total 2. Good: the long-term trend is up, fear looks overdone.",15325.858758746888
+2025-11-24,10926.614166836905,HOLD,Total 1. Good: the long-term trend is up.,15551.434598991722
+2025-11-25,10957.627655606437,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",15697.710998415409
+2025-11-26,10980.603729825187,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",15806.078600479965
+2025-11-28,10998.895966153312,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",15892.354687874364
+2025-12-01,10983.512970547843,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",15819.80015438605
+2025-12-02,10989.72543392675,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",15849.101494244038
+2025-12-03,11001.361786465812,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",15903.984831120055
+2025-12-04,11003.82699642675,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",15915.612095617418
+2025-12-05,11010.236603360343,HOLD,Total 1. Good: the long-term trend is up.,15945.843271185395
+2025-12-08,11000.07974300878,HOLD,Total 1. Good: the long-term trend is up.,15897.938020256794
+2025-12-09,10997.170502286124,HOLD,Total 1. Good: the long-term trend is up.,15884.216466350706
+2025-12-10,11019.50570736425,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",15989.561382670714
+2025-12-11,11027.394806485343,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",16026.770644186106
+2025-12-12,10990.859161954093,HOLD,"Total 3. Good: the long-term trend is up, bond investors are confident, most companies are joining in.",15854.448769263561
+2025-12-15,10985.780731778312,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",15830.49614379926
+2025-12-16,10976.61019955175,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",15787.242950168935
+2025-12-17,10939.778839688468,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",15613.526321681404
+2025-12-18,10964.776398282218,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",15731.428338208765
+2025-12-19,10995.00650082128,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, most companies are joining in.",15874.009864153282
+2025-12-22,11015.973908047843,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",15972.903505469925
+2025-12-23,11031.452423672843,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",16045.90856307159
+2025-12-24,11043.419281583,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",16102.350742167297
+2025-12-26,11043.0726018955,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",16100.715613116912
+2025-12-29,11030.907684903312,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",16043.339280188726
+2025-12-30,11026.753937344718,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",16023.747958441558
+2025-12-31,11001.583344083,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",15905.02981676317
+2026-01-02,11007.764679532218,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",15934.184340456422
+2026-01-05,11030.264984708,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",16040.307958199191
+2026-01-06,11050.490814786124,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",16135.703920297143
+2026-01-07,11039.463287930655,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",16083.692134878447
+2026-01-08,11039.116913418937,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",16082.058445202227
+2026-01-09,11061.66665707128,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",16188.415241559576
+2026-01-12,11067.056671719718,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",16213.837468045393
+2026-01-13,11060.183197598624,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",16181.418443748029
+2026-01-14,11043.319794278312,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in.",16101.88150618981
+2026-01-15,11052.616974454093,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",16145.732040098223
+2026-01-16,11049.748932461905,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone.",16132.204801704287
+2026-01-20,10980.121552090812,HOLD,"Total 5. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone, most companies are joining in.",15803.804389300733
+2026-01-21,11018.792511563468,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, most companies are joining in.",15986.197565249282
+2026-01-22,11036.495453458,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, most companies are joining in.",16069.69422113286
+2026-01-23,11037.732025723624,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",16075.526565245675
+2026-01-26,11055.039764981437,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",16157.15923158678
+2026-01-27,11068.688751797843,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, most companies are joining in.",16221.535241074844
+2026-01-28,11068.342377286124,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, bond investors are confident, most companies are joining in.",16219.901551398623
+2026-01-29,11061.518341641593,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",16187.715705715838
+2026-01-30,11051.281830411124,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",16139.434778130413
+2026-02-02,11068.292938809562,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",16219.668372784045
+2026-02-03,11039.215790372062,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",16082.524802431386
+2026-02-04,11022.69906673925,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in.",16004.62299392355
+2026-02-05,10980.31900082128,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in.",15804.735664384887
+2026-02-06,11044.60611019628,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",16107.948468291366
+2026-02-09,11061.07309017675,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",16185.615658810459
+2026-02-10,11052.023712735343,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",16142.93389672327
+2026-02-11,11051.232697110343,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",16139.203038889998
+2026-02-12,10998.369232754874,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",15889.870328067176
+2026-02-13,11000.742584805655,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried.",15901.064340941155
+2026-02-17,11006.182037930655,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried.",15926.719746041552
+2026-02-18,11023.193451504874,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried.",16006.954780069345
+2026-02-19,11014.242645840812,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",15964.73793583715
+2026-02-20,11038.720795254874,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, most companies are joining in. Bad: bond investors are worried.",16080.190137537264
+2026-02-23,11003.907562833,HOLD,"Total 2. Good: the long-term trend is up, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",15915.992090396732
+2026-02-24,11028.435455899405,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried.",16031.678910085588
+2026-02-25,11057.117096524405,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried.",16166.957051521611
+2026-02-26,11038.078095059562,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried.",16077.158815547731
+2026-02-27,11021.709992032218,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried.",15999.957982257798
+2026-03-02,11023.638702969718,HOLD,"Total 2. Good: the long-term trend is up, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",16009.054826974725
+2026-03-03,10993.720490079093,HOLD,"Total 2. Good: the long-term trend is up, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",15867.944341425888
+2026-03-04,11017.4573675205,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried.",15979.900303281473
+2026-03-05,10998.566986661124,HOLD,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: bond investors are worried.",15890.803042525495
+2026-03-06,10954.406830411124,HOLD,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: bond investors are worried.",15682.519843487806
+2026-03-09,10983.533722500968,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: bond investors are worried.",15819.898031829207
+2026-03-10,10978.14340267675,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: bond investors are worried.",15794.474365969227
+2026-03-11,10973.940216641593,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone.",15774.64986560748
+2026-03-12,10923.153778653312,SELL,"Total 0. Good: the long-term trend is up, fear looks overdone. Bad: bond investors are worried, only a few giants are leading.",15535.113535345325
+2026-03-13,10937.372969056763,BUY,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone.",15447.182167662244
+2026-03-16,10938.93481031141,HOLD,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: only a few giants are leading.",15604.386295739556
+2026-03-17,10947.637508065316,HOLD,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: only a few giants are leading.",15645.43292877636
+2026-03-18,10901.35180249891,HOLD,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: only a few giants are leading.",15427.124488685919
+2026-03-19,10893.290889412972,HOLD,"Total 1. Good: the long-term trend is up, fear looks overdone. Bad: only a few giants are leading.",15389.104859516156
+2026-03-20,10833.901328469352,STAY OUT,"Total -1. Good: fear looks overdone. Bad: the long-term trend is down, only a few giants are leading. Needs 3 more points to buy.",15168.490542014872
+2026-03-23,10833.901328469352,STAY OUT,Total 0. Good: fear looks overdone. Bad: the long-term trend is down. Needs 2 more points to buy.,15327.760172017624
+2026-03-24,10833.901328469352,STAY OUT,Total 0. Good: fear looks overdone. Bad: the long-term trend is down. Needs 2 more points to buy.,15276.30686377459
+2026-03-25,10833.901328469352,STAY OUT,Total 0. Good: fear looks overdone. Bad: the long-term trend is down. Needs 2 more points to buy.,15361.438648708552
+2026-03-26,10833.901328469352,STAY OUT,Total 0. Good: fear looks overdone. Bad: the long-term trend is down. Needs 2 more points to buy.,15087.102569281658
+2026-03-27,10833.901328469352,STAY OUT,"Total 1. Good: bond investors are confident, fear looks overdone. Bad: the long-term trend is down. Needs 1 more point to buy.",14829.838906814806
+2026-03-30,10833.901328469352,STAY OUT,Total 0. Good: fear looks overdone. Bad: the long-term trend is down. Needs 2 more points to buy.,14780.255345610898
+2026-03-31,10833.901328469352,STAY OUT,Total -1. Bad: the long-term trend is down. Needs 3 more points to buy.,15209.88838234771
+2026-04-01,10833.901328469352,STAY OUT,Total -1. Bad: the long-term trend is down. Needs 3 more points to buy.,15324.485595794364
+2026-04-02,10833.901328469352,STAY OUT,Total -1. Bad: the long-term trend is down. Needs 3 more points to buy.,15338.28487590531
+2026-04-06,10833.901328469352,STAY OUT,Total 0. Good: bond investors are confident. Bad: the long-term trend is down. Needs 2 more points to buy.,15410.784713175388
+2026-04-07,10833.901328469352,STAY OUT,Total 0. Good: bond investors are confident. Bad: the long-term trend is down. Needs 2 more points to buy.,15417.56704423649
+2026-04-08,10833.901328469352,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: the market is wild. Needs 1 more point to buy.",15810.24558868495
+2026-04-09,10833.901328469352,STAY OUT,"Total 0. Good: the long-term trend is up, bond investors are confident. Bad: the market is wild, fear looks too low. Needs 2 more points to buy.",15901.457290087947
+2026-04-10,10833.901328469352,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low. Needs 1 more point to buy.",15890.934025574425
+2026-04-13,10833.901328469352,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low. Needs 1 more point to buy.",16046.225225387687
+2026-04-14,10833.901328469352,STAY OUT,"Total 0. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low, only a few giants are leading. Needs 2 more points to buy.",16241.746933086724
+2026-04-15,10833.901328469352,STAY OUT,"Total 0. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low, only a few giants are leading. Needs 2 more points to buy.",16369.911687403908
+2026-04-16,10833.901328469352,STAY OUT,"Total 0. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low, only a few giants are leading. Needs 2 more points to buy.",16410.13787716719
+2026-04-17,10833.901328469352,STAY OUT,"Total 0. Good: the long-term trend is up, bond investors are confident. Bad: fear looks too low, only a few giants are leading. Needs 2 more points to buy.",16608.46636448617
+2026-04-20,10833.901328469352,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",16575.252805650238
+2026-04-21,10833.901328469352,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",16466.735508672617
+2026-04-22,10833.901328469352,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",16633.489884328537
+2026-04-23,10833.901328469352,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",16568.93827119246
+2026-04-24,10833.901328469352,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",16697.337643498387
+2026-04-27,10833.901328469352,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",16726.103536167342
+2026-04-28,10833.901328469352,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",16644.715563434125
+2026-04-29,10833.901328469352,BUY,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",16642.141962428766
+2026-04-30,10863.039465307978,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",16807.726126889298
+2026-05-01,10878.828039526728,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",16854.268290484524
+2026-05-04,10857.882727026728,SELL,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading.,16792.524896342547
+2026-05-05,10884.851129206205,STAY OUT,"Total 1. Good: the long-term trend is up, bond investors are confident. Bad: only a few giants are leading. Needs 1 more point to buy.",16927.238803106255
+2026-05-06,10884.851129206205,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",17162.516025216926
+2026-05-07,10884.851129206205,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",17109.89538452683
+2026-05-08,10884.851129206205,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",17251.154125614565
+2026-05-11,10884.851129206205,BUY,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",17290.446161545366
+2026-05-12,10892.162398042936,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",17264.252430507608
+2026-05-13,10924.928999605436,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",17360.843073161737
+2026-05-14,10971.421187105436,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",17497.894523567895
+2026-05-15,10900.016890230436,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",17287.40620331085
+2026-05-18,10895.891401949186,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",17275.244930998615
+2026-05-19,10856.856733980436,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",17160.17704220031
+2026-05-20,10916.518843355436,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",17336.051292559783
+2026-05-21,10928.181441011686,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",17370.430744468613
+2026-05-22,10951.348921480436,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",17438.724730431277
+2026-05-26,10990.620894136686,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",17554.49215507332
+2026-05-27,10989.589644136686,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",17551.4521968388
+2026-05-28,11022.435347261686,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",17648.27601810751
+2026-05-29,11037.350874605436,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",17692.244580697377
+2026-06-01,11053.694624605436,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",17740.423312717154
+2026-06-02,11061.866987886686,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",17764.514118101204
+2026-06-03,11019.579390230436,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",17639.85711862186
+2026-06-04,11042.190718355436,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",17706.511657411647
+2026-06-05,10887.163862886686,HOLD,"Total 3. Good: the long-term trend is up, fear looks overdone, most companies are joining in.",17249.517557190014
+2026-06-08,10900.413374605436,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17288.574975132073
+2026-06-09,10772.178648079509,BUY,"Total 2. Good: the long-term trend is up, most companies are joining in.",17237.824081481103
+2026-06-10,10722.63170020073,HOLD,"Total 3. Good: the long-term trend is up, fear looks overdone, most companies are joining in.",16966.060163685404
+2026-06-11,10795.99986426323,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17254.43014121199
+2026-06-12,10819.741685552293,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17347.746207642856
+2026-06-15,10897.572496099168,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17653.656398732808
+2026-06-16,10870.795884771043,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17548.412238604284
+2026-06-17,10815.04136816948,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17329.27184024701
+2026-06-18,10860.881089849168,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17509.442622486233
+2026-06-22,10846.861802739793,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17454.34050073728
+2026-06-23,10782.372789067918,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17200.869589192753
+2026-06-24,10780.344346685106,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17192.896895697966
+2026-06-25,10786.667710942918,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17217.750569388976
+2026-06-26,10754.99009863823,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17093.243264822693
+2026-06-29,10826.638169927293,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: fear looks too low.",17374.852501900637
+2026-06-30,10861.060166997606,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: fear looks too low.",17510.146476452464
+2026-07-01,10855.034898442918,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: fear looks too low.",17486.46445333101
+2026-07-02,10849.188707036668,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: fear looks too low.",17463.486284175782
+2026-07-06,10887.96568457573,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: fear looks too low.",17615.89729628674
+2026-07-07,10866.667955083543,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17532.18761302688
+2026-07-08,10852.887437505418,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17478.0239632329
+2026-07-09,10890.530992192918,SELL,Total 0. Good: the long-term trend is up. Bad: fear looks too low.,17625.980112306053
+2026-07-10,10890.31571720622,STAY OUT,Total 1. Good: the long-term trend is up. Needs 1 more point to buy.,17701.950280685705
+2026-07-13,10890.31571720622,STAY OUT,Total 1. Good: the long-term trend is up. Needs 1 more point to buy.,17566.421688145136
+2026-07-14,10890.31571720622,STAY OUT,Total 1. Good: the long-term trend is up. Needs 1 more point to buy.,17628.79264942265
+2026-07-15,10890.31571720622,STAY OUT,Total 1. Good: the long-term trend is up. Needs 1 more point to buy.,17698.667068217463
+2026-07-16,10890.31571720622,BUY,"Total 2. Good: the long-term trend is up, most companies are joining in.",17602.76444641376
+2026-07-17,10895.320457428657,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17428.546915717132
+2026-07-20,10888.162132233345,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, most companies are joining in.",17400.41146893204
+2026-07-21,10925.089744538032,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",17545.553641514438
+2026-07-22,10919.899070709907,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",17525.1519521129
+2026-07-23,10864.835960358345,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",17308.729092177393
+2026-07-24,10869.309959381782,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",17326.313926339844
+2026-07-27,10870.265037506782,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident.",17330.067814159742
+2026-07-28,10880.82399746772,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in.",17371.56928943239
+2026-07-29,10812.815330475532,HOLD,"Total 4. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in.",17104.264552796983
+2026-07-30,10885.775535553657,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",17391.03106750479
+2026-07-31,10917.63259121772,HOLD,Total 1. Good: the long-term trend is up.,17516.243665411468
+2026-08-03,10981.10720059272,HOLD,Total 1. Good: the long-term trend is up.,17765.727510521516
+2026-08-04,11062.598655670845,HOLD,Total 1. Good: the long-term trend is up.,18086.025685755518
+2026-08-05,11053.411155670845,HOLD,Total 1. Good: the long-term trend is up.,18049.91466672731
+2026-08-06,11046.073753327095,HOLD,Total 1. Good: the long-term trend is up.,18021.07536597599
+2026-08-07,11074.112327545845,HOLD,Total 1. Good: the long-term trend is up.,18131.2796094739
+2026-08-10,11072.740135163032,HOLD,Total 1. Good: the long-term trend is up.,18125.886274481127
+2026-08-11,11058.005271881782,HOLD,Total 1. Good: the long-term trend is up.,18067.971615615577
+2026-08-12,11069.518577545845,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",18113.224099959796
+2026-08-13,11101.67409512397,HOLD,Total 1. Good: the long-term trend is up.,18239.60978781019
+2026-08-14,11092.486961334907,HOLD,"Total 2. Good: the long-term trend is up, bond investors are confident.",18203.500208156147
+2026-08-17,11070.592674225532,HOLD,Total 1. Good: the long-term trend is up.,18117.445784383017
+2026-08-18,11039.45192715522,HOLD,Total 1. Good: the long-term trend is up.,17995.048602341263
+2026-08-19,11049.056175202095,HOLD,"Total 2. Good: the long-term trend is up, most companies are joining in.",18032.79762916818
+2026-08-20,11010.517967194282,HOLD,Total 1. Good: the long-term trend is up.,17881.3250890122
+2026-08-21,11029.131004303657,HOLD,Total 1. Good: the long-term trend is up.,17954.482720275257
+2026-08-24,11015.707908600532,HOLD,Total 1. Good: the long-term trend is up.,17901.72389966541
+2026-08-25,11030.26442715522,SELL,Total 0. Good: the long-term trend is up. Bad: only a few giants are leading.,17958.937583313058
+2026-08-26,11020.943864289966,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",17962.924649747532
+2026-08-27,11020.943864289966,STAY OUT,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading. Needs 1 more point to buy.",18080.632350762742
+2026-08-28,11020.943864289966,BUY,"Total 2. Good: the long-term trend is up, the market is calm.",18039.598672093416
+2026-08-31,11014.344875981535,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",17985.668200914013
+2026-09-01,10961.946804692472,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone.",17862.099368302708
+2026-09-02,10995.552761723722,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",17941.35130977644
+2026-09-03,11075.195095708097,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",18129.169486949373
+2026-09-04,11045.565579106535,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",18059.29506815456
+2026-09-08,11003.507473637785,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",17960.110673256775
+2026-09-09,10968.111355473722,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",17876.63704735982
+2026-09-10,10911.991184355447,BUY,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",17769.479958967248
+2026-09-11,10903.914113569128,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",17920.952499123232
+2026-09-14,10870.009084272253,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",17840.995264309102
+2026-09-15,10835.30876688944,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, fear looks overdone. Bad: only a few giants are leading.",17759.16252495919
+2026-09-16,10797.79702134975,BUY,"Total 3. Good: the long-term trend is up, the market is calm, bond investors are confident, fear looks overdone. Bad: only a few giants are leading.",17680.846176692103
+2026-09-17,10790.386652079385,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",17881.3250890122
+2026-09-18,10798.193292704385,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",17904.337803147362
+2026-09-21,10892.366144266885,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",18181.944140675027
+2026-09-22,10891.409601298135,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",18179.12440668761
+2026-09-23,10846.994073954385,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",18048.194614601245
+2026-09-24,10841.970636454385,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",18033.386333201288
+2026-09-25,10875.222101298135,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",18131.40627440034
+2026-09-28,10829.451593485635,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",17996.482219008678
+2026-09-29,10818.208429423135,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",17963.339189506783
+2026-09-30,10805.688898173135,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",17926.43363594001
+2026-10-01,10816.533624735635,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",17958.402136124023
+2026-10-02,10861.586847391885,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",18091.211750868664
+2026-10-05,10902.972101298135,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",18213.208786892807
+2026-10-06,10936.941339579385,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, bond investors are confident. Bad: only a few giants are leading.",18313.34460811304
+2026-10-07,10922.029230204385,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",18269.38612114232
+2026-10-08,10895.795343485635,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",18192.052865429294
+2026-10-09,10932.794366923135,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",18301.120003337586
+2026-10-12,10929.046320048135,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",18290.071367254182
+2026-10-13,10928.329034891885,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",18287.95692660716
+2026-10-14,10861.267511454385,HOLD,"Total 1. Good: the long-term trend is up, the market is calm. Bad: only a few giants are leading.",18090.270400165362
+2026-10-15,10878.730402079385,HOLD,"Total 2. Good: the long-term trend is up, the market is calm.",18141.748177769186
+2026-10-16,10810.632745829385,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",17941.00729935123
+2026-10-19,10836.388605204385,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",18016.93140775763
+2026-10-20,10856.881769266885,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",18077.341941423678
+2026-10-21,10889.097101298135,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, most companies are joining in. Bad: bond investors are worried.",18172.307530646573
+2026-10-22,10816.294366923135,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",17957.69684278363
+2026-10-23,10784.477960673135,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",17863.90722225278
+2026-10-26,10827.537530985635,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",17990.83987228552
+2026-10-27,10861.746027079385,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, most companies are joining in. Bad: bond investors are worried.",18091.68098684615
+2026-10-28,10882.877374735635,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, most companies are joining in. Bad: bond investors are worried.",18153.97278254464
+2026-10-29,10859.353937235635,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, most companies are joining in. Bad: bond investors are worried.",18084.629492816366
+2026-10-30,10750.588312235635,HOLD,"Total 2. Good: the long-term trend is up, the market is calm, most companies are joining in. Bad: bond investors are worried.",17764.006019021286
+2026-11-02,10721.722589579385,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",17678.91453656392
+2026-11-03,10739.663995829385,HOLD,"Total 3. Good: the long-term trend is up, the market is calm, fear looks overdone, most companies are joining in. Bad: bond investors are worried.",17731.802900848536
+2026-11-04,10839.020441141885,HOLD,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried.",18024.68963450197
+2026-11-05,10688.65697051312,STAY OUT,"Total 1. Good: the long-term trend is up, fear looks overdone, most companies are joining in. Bad: the market is wild, bond investors are worried. Needs 1 more point to buy.",17229.949265429474
+2026-11-06,10688.65697051312,STAY OUT,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: bond investors are worried. Needs 1 more point to buy.",17283.777541043226
+2026-11-09,10688.65697051312,STAY OUT,"Total -1. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, bond investors are worried, fear looks too low. Needs 3 more points to buy.",17692.78290663474
+2026-11-10,10688.65697051312,STAY OUT,"Total -1. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, bond investors are worried, fear looks too low. Needs 3 more points to buy.",17627.671376948838
+2026-11-11,10688.65697051312,STAY OUT,"Total 0. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, fear looks too low. Needs 2 more points to buy.",17860.146137562064
+2026-11-12,10688.65697051312,STAY OUT,"Total 0. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, fear looks too low. Needs 2 more points to buy.",17796.9158699086
+2026-11-13,10688.65697051312,STAY OUT,"Total 0. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, fear looks too low. Needs 2 more points to buy.",17732.273576200187
+2026-11-16,10688.65697051312,STAY OUT,"Total 0. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, fear looks too low. Needs 2 more points to buy.",17393.316793677335
+2026-11-17,10688.65697051312,STAY OUT,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild. Needs 1 more point to buy.",17216.786188699047
+2026-11-18,10688.65697051312,STAY OUT,"Total 1. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild. Needs 1 more point to buy.",17164.132442403177
+2026-11-19,10688.65697051312,STAY OUT,"Total -1. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild. Needs 3 more points to buy.",16827.29010052735
+2026-11-20,10688.65697051312,STAY OUT,"Total -1. Good: fear looks overdone, most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried. Needs 3 more points to buy.",16214.721243782133
+2026-11-23,10688.65697051312,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",16978.198406011015
+2026-11-24,10688.65697051312,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",16895.69347892648
+2026-11-25,10688.65697051312,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",16846.800817321327
+2026-11-27,10688.65697051312,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",17119.94077681788
+2026-11-30,10688.65697051312,STAY OUT,"Total 0. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, fear looks too low. Needs 2 more points to buy.",17228.068003397035
+2026-12-01,10688.65697051312,STAY OUT,"Total 0. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, fear looks too low. Needs 2 more points to buy.",17372.160872213826
+2026-12-02,10688.65697051312,STAY OUT,"Total 0. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, fear looks too low. Needs 2 more points to buy.",17367.694494182713
+2026-12-03,10688.65697051312,STAY OUT,"Total 0. Good: the long-term trend is up, most companies are joining in. Bad: the market is wild, fear looks too low. Needs 2 more points to buy.",17375.216663564148
+2026-12-04,10688.65697051312,STAY OUT,"Total -2. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, fear looks too low. Needs 4 more points to buy.",17114.299869468883
+2026-12-07,10688.65697051312,STAY OUT,"Total -2. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, fear looks too low. Needs 4 more points to buy.",16951.166959209764
+2026-12-08,10688.65697051312,STAY OUT,"Total -2. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, fear looks too low. Needs 4 more points to buy.",17026.856449627423
+2026-12-09,10688.65697051312,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",17036.02382367839
+2026-12-10,10688.65697051312,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",16536.519246895095
+2026-12-11,10688.65697051312,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",16578.59503245921
+2026-12-14,10688.65697051312,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",16393.838404133257
+2026-12-15,10688.65697051312,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",16185.5739169597
+2026-12-16,10688.65697051312,STAY OUT,"Total -3. Good: most companies are joining in. Bad: the long-term trend is down, the market is wild, bond investors are worried, fear looks too low. Needs 5 more points to buy.",16363.751165981686
+2026-12-17,10688.65697051312,STAY OUT,"Total -3. Bad: the long-term trend is down, the market is wild, fear looks too low. Needs 5 more points to buy.",16904.155559637053
+2026-12-18,10688.65697051312,STAY OUT,"Total -3. Bad: the long-term trend is down, the market is wild, fear looks too low. Needs 5 more points to buy.",17153.825084014265
+2026-12-21,10688.65697051312,STAY OUT,"Total -3. Good: bond investors are confident. Bad: the long-term trend is down, the market is wild, fear looks too low, only a few giants are leading. Needs 5 more points to buy.",17250.277546748646
+2026-12-22,10688.65697051312,STAY OUT,"Total -3. Bad: the long-term trend is down, the market is wild, fear looks too low. Needs 5 more points to buy.",17184.718371697716
+2026-12-23,10688.65697051312,STAY OUT,"Total -1. Good: the long-term trend is up, bond investors are confident. Bad: the market is wild, fear looks too low, only a few giants are leading. Needs 3 more points to buy.",17320.082875583583
+2026-12-24,10688.65697051312,STAY OUT,"Total -1. Good: the long-term trend is up, bond investors are confident. Bad: the market is wild, fear looks too low, only a few giants are leading. Needs 3 more points to buy.",17447.89791379637
