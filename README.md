@@ -41,7 +41,9 @@ The product and the five factors are settled. The other choices are a starting p
 | Volatility | Is the market calm or wild? |
 | Bond market worry | Are risky company bonds (HYG) doing better or worse than safe government bonds (IEF)? |
 | Fear gap (bonus factor) | Is expected volatility (VIX) far above what is actually happening? |
-| Pullback (RSI) | Is it temporarily cheap or overheated? |
+| Market breadth | Are most companies rising (RSP), or only the giants that lead SPY? |
+
+**Changed on 27 Dec, before any profit results:** market breadth replaced pullback (RSI). In the older 70% of the data, pullback gave an opinion on only 220 of 1,969 days, and 186 of those only said that SPY had risen too quickly.
 
 ## Files
 
