@@ -5,7 +5,7 @@ It decides whether to buy, sell or stay out, and explains every decision, includ
 
 It uses past data only. No real money is involved.
 
-**Status:** files set up. No trading code written yet.
+**Status:** step 1 (price download) works. The factors come next.
 
 ## Setup
 
@@ -17,7 +17,13 @@ py -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
 ```
 
-How to run the program will be added here once there is code to run.
+3. Download the SPY and VIX prices from Yahoo Finance:
+
+```
+.venv\Scripts\python -m whynot.data
+```
+
+This saves `spy.csv` and `vix.csv` in the `data` folder. SPY prices are adjusted for dividends and splits.
 
 ## Draft plan
 

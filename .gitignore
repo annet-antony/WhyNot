@@ -3,6 +3,9 @@
 __pycache__/
 *.pyc
 
+# Downloaded prices (whynot/data.py fetches them again)
+data/*.csv
+
 # Private settings
 .env
 .streamlit/secrets.toml
