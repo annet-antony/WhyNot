@@ -21,9 +21,9 @@ How to run the program will be added here once there is code to run.
 
 ## Draft plan
 
-These choices are a starting point and can still change.
+The product is settled. The other choices are a starting point and can still change.
 
-- **Product:** SPY, a fund that tracks the US stock market, using daily prices from 2015
+- **Product (settled):** SPY, a fund that tracks the US stock market, using daily prices from 2015
 - **Decision:** add up the five scores. Buy at +2 or more, sell or stay out at 0 or less, change nothing at +1
 - **Risk:** at most 1% of the account per trade, a stop-loss, and stop trading after a 15% fall from the peak
 - **Target:** 1% profit a month
