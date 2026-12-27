@@ -1,0 +1,8 @@
+# Python's own working files
+.venv/
+__pycache__/
+*.pyc
+
+# Private settings
+.env
+.streamlit/secrets.toml
