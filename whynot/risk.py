@@ -1,4 +1,3 @@
-"""Step 4: position size, stop-loss and overall loss limit."""
 import pandas as pd
 
 from whynot.data import load_data
