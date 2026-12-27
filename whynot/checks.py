@@ -1,5 +1,5 @@
 from datetime import datetime
-
+import sys
 import numpy as np
 import pandas as pd
 
@@ -63,8 +63,65 @@ def log_switches(table):
     path = backtest.REPORTS_FOLDER / "switch_log.csv"
     log.to_csv(path, mode="a", header=not path.exists(), index=False)
 
+def light(count, amber_from, red_from):
+    """Turn a count into a traffic light."""
+    if count >= red_from:
+        return "RED"
+    return "AMBER" if count >= amber_from else "GREEN"
+
+
+def overfitting_meter():
+    """Count the versions tried and the settings used. More of either means more risk of luck.
+
+    The limits come from QuantConnect's research guide.
+    """
+    runs = pd.read_csv(backtest.REPORTS_FOLDER / "run_log.csv")
+    switches = pd.read_csv(backtest.REPORTS_FOLDER / "switch_log.csv").round(2)
+    settings = runs.columns.drop(["time", "final_account", "cost", "MONTHLY_TARGET"])
+
+    # Running the same version twice teaches us nothing new, so count each version once
+    versions = (len(runs.drop_duplicates(subset=["cost", *settings]))
+                + len(switches.drop_duplicates(subset=["test", "final"])))
+    lights = [light(versions, 30, 70), light(len(settings), 10, 20)]
+    overall = next(colour for colour in ["RED", "AMBER", "GREEN"] if colour in lights)
+    return {"versions": versions, "versions_light": lights[0],
+            "settings": len(settings), "settings_light": lights[1], "overall": overall}
+
+def confidence_level(scores, trades):
+    """For each total score that led to a buy, count how many of those trades made money."""
+    evening_before = scores["total"].shift(1)  # we buy the morning after the decision
+    score = trades["buy_date"].map(evening_before).astype(int).rename("score")
+    won = trades["profit"] > 0
+    table = won.groupby(score).agg(won="sum", trades="count")
+    table["win_rate"] = table["won"] / table["trades"] * 100
+    return table
+
+def luck_test(trades, start_money=backtest.START_MONEY, tries=1000):
+    """Draw the same number of trades at random, 1,000 times, and see how much results vary.
+
+    A trade can be drawn twice or not at all, as if the past had gone a little differently.
+    """
+    account_before = start_money + trades["profit"].cumsum().shift(1, fill_value=0)
+    growth = (1 + trades["profit"] / account_before).to_numpy()  # 1.02 means the account grew 2%
+
+    random = np.random.default_rng(1)  # a fixed start, so everyone gets the same answer
+    picks = random.choice(growth, size=(tries, len(growth)))
+    accounts = start_money * np.cumprod(picks, axis=1)
+    peaks = np.maximum(np.maximum.accumulate(accounts, axis=1), start_money)
+    return pd.DataFrame({"final": accounts[:, -1],
+                         "largest_drop": (accounts / peaks - 1).min(axis=1) * 100})
+
+def print_scramble_test(prices, scores):
+    print("\nScramble test (takes a minute or two)")
+    for name in FACTOR_NAMES:
+        result = scramble_test(prices, scores, name)
+        print(f"{name:<11} typical scrambled ${result['typical_scrambled']:,.0f}, "
+              f"real one beats {result['real_beats']:.0f}% of copies", flush=True)
+
+
 def main():
     prices, scores = older_data()
+    _, trades = backtest.run_backtest(prices, scores)
 
     switches = factor_switches(prices, scores)
     switches.to_csv(backtest.REPORTS_FOLDER / "factor_switches.csv")
@@ -72,11 +129,27 @@ def main():
     print("Factor switches (older data only)")
     print(switches.astype(float).round(1).to_string())
 
-    print("\nScramble test (takes a minute or two)")
-    for name in FACTOR_NAMES:
-        result = scramble_test(prices, scores, name)
-        print(f"{name:<11} typical scrambled ${result['typical_scrambled']:,.0f}, "
-              f"real one beats {result['real_beats']:.0f}% of copies", flush=True)
+    meter = overfitting_meter()
+    print(f"\nOverfitting meter: {meter['overall']}")
+    print(f"Versions tried: {meter['versions']} ({meter['versions_light']})")
+    print(f"Settings used:  {meter['settings']} ({meter['settings_light']})")
+
+    print("\nConfidence level (past trades by total score when we bought)")
+    for score, row in confidence_level(scores, trades).iterrows():
+        print(f"Score {score}: {row['won']:.0f} of {row['trades']:.0f} made money "
+              f"({row['win_rate']:.0f}%)")
+
+    luck = luck_test(trades)
+    low, middle, high = luck["final"].quantile([0.05, 0.5, 0.95])
+    print("\nLuck test (1,000 random versions of the past)")
+    print(f"Typical result:     ${middle:,.0f}")
+    print(f"9 out of 10 fall between ${low:,.0f} and ${high:,.0f}")
+    print(f"Lost money in:      {(luck['final'] < backtest.START_MONEY).mean() * 100:.0f}% of versions")
+    print(f"Typical worst drop: {luck['largest_drop'].median():.1f}%")
+    print(f"Bad-luck drop:      {luck['largest_drop'].quantile(0.05):.1f}% (1 in 20 were worse)")
+
+    if "scramble" in sys.argv:
+        print_scramble_test(prices, scores)
 
 
 if __name__ == "__main__":
