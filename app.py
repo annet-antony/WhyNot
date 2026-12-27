@@ -195,8 +195,8 @@ with st.container(key="card_title"):
     title.markdown("## WhyNot\nFive factors. One decision. Every reason shown.")
     with picker:
         date = choose_day(scores.index)
-    st.caption(f"Past data only, {first:%d %B %Y} to {last:%d %B %Y}. The newest 30% stays hidden "
-               "until the final test. No real money is used.")
+    st.caption(f"Past data only, {first:%d %B %Y} to {last:%d %B %Y}. The final test on "
+               "newer data is in the backtest report. No real money is used.")
 
 show_decision(date, scores, days, trades)
 show_results(older_prices, days, trades)

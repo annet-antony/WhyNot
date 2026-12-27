@@ -76,7 +76,7 @@ def overfitting_meter():
     The limits come from QuantConnect's research guide.
     """
     runs = pd.read_csv(backtest.REPORTS_FOLDER / "run_log.csv")
-    switches = pd.read_csv(backtest.REPORTS_FOLDER / "switch_log.csv").round(2)
+    switches = pd.read_csv(backtest.REPORTS_FOLDER / "switch_log.csv").round(-1)  # to $10: new downloads differ by cents
     settings = runs.columns.drop(["time", "final_account", "cost", "MONTHLY_TARGET"])
 
     # Running the same version twice teaches us nothing new, so count each version once

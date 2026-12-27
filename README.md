@@ -5,62 +5,75 @@ It decides whether to buy, sell or stay out, and explains every decision, includ
 
 It uses past data only. No real money is involved.
 
-**Status:** steps 1 to 4 work (data, factors, decision, risk rules). The backtest comes next.
+**Result:** the system runs from start to finish, and its rules were tested once on data they had never seen. It missed its 1% monthly target and made less than simply holding SPY. See [the backtest report](reports/BACKTEST_REPORT.md) and [the one-page summary](ONE_PAGER.md).
 
-## Setup
+## Setup (Windows)
 
-1. Install Python 3.13.
-2. Open a terminal in this folder and run:
+You need [Python 3.13](https://www.python.org/downloads/), [Git](https://git-scm.com/downloads) and an internet connection.
 
+1. Open PowerShell and get the code:
+
+```powershell
+git clone https://github.com/annet-antony/WhyNot.git
+cd WhyNot
 ```
-py -m venv .venv
+
+2. Install the tools:
+
+```powershell
+py -3.13 -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
 ```
 
-3. Download the SPY and VIX prices from Yahoo Finance:
+3. Download the prices from Yahoo Finance. The files are not in this repository because Yahoo's data is for personal use:
 
-```
+```powershell
 .venv\Scripts\python -m whynot.data
 ```
 
-This saves `spy.csv` and `vix.csv` in the `data` folder. SPY prices are adjusted for dividends and splits.
+On Mac or Linux, use `python3.13` instead of `py -3.13`, and `.venv/bin/python` instead of `.venv\Scripts\python`. This has only been tested on Windows.
 
-## Draft plan
+## Run it
 
-The product and the five factors are settled. The other choices are a starting point and can still change.
-
-- **Product (settled):** SPY, a fund that tracks the US stock market, using daily prices from 2015
-- **Decision:** add up the five scores. Buy at +2 or more, sell or stay out at 0 or less, change nothing at +1
-- **Risk:** at most 1% of the account per trade, a stop-loss 2 average daily ranges (ATR) below the buying price, and stop trading for good after a 15% fall from the peak
-- **Target:** 1% profit a month
-- **Testing:** build on the oldest 70% of the data. Run the newest 30% once, at the end
-
-| Factor | Question it answers |
+| Command | What it does |
 |---|---|
-| Trend | Is the price above its 200-day average? |
-| Volatility | Is the market calm or wild? |
-| Bond market worry | Are risky company bonds (HYG) doing better or worse than safe government bonds (IEF)? |
-| Fear gap (bonus factor) | Is expected volatility (VIX) far above what is actually happening? |
-| Market breadth | Are most companies rising (RSP), or only the giants that lead SPY? |
+| `.venv\Scripts\python -m streamlit run app.py` | Opens the dashboard in your browser. Press Ctrl+C in PowerShell to stop it |
+| `.venv\Scripts\python -m whynot.backtest` | Runs the backtest on the older 70% of the data |
+| `.venv\Scripts\python -m whynot.checks` | Factor switches, overfitting meter, confidence level and luck test. Add `scramble` at the end for one more factor test, which takes a minute or two |
+| `.venv\Scripts\python -m whynot.final_test` | Shows the saved result of the final test. It was run once, so it does not run again |
+| `.venv\Scripts\python -m whynot.report` | Writes the backtest report again from the saved results |
 
-**Changed on 27 Dec, before any profit results:** market breadth replaced pullback (RSI). In the older 70% of the data, pullback gave an opinion on only 220 of 1,969 days, and 186 of those only said that SPY had risen too quickly.
+Yahoo adjusts old prices after each new dividend. If you download the data later, the results can differ by a few dollars.
+
+## How it decides
+
+- **Product:** SPY, a fund that tracks the US stock market, using daily prices from 2015
+- **Decision:** each factor gives +1, 0 or -1. Buy at a total of +2 or more, sell or stay out at 0 or less, change nothing at +1
+- **Risk:** plan to lose at most 1% of the account per trade, with a stop-loss 2 average daily ranges (ATR) below the buying price. Stop trading for good after a 15% fall from the peak
+- **Target:** 1% profit a month
+- **Testing:** built on the oldest 70% of the data. The newest 30% was run once, at the end
+
+| Factor | Question it answers | +1 | -1 |
+|---|---|---|---|
+| Trend | Is SPY above its 200-day average? | Above | Below |
+| Volatility | Is the market calm or wild? | Below 12% a year | Above 20% a year |
+| Bond market worry | Over 20 days, are risky company bonds (HYG) beating safe government bonds (IEF)? | By more than 1% | Behind by more than 1% |
+| Fear gap (bonus factor) | Is expected movement (VIX) far above what is really happening? | More than 8 points above | Below it |
+| Market breadth | Over 20 days, is the average company (RSP) beating the giants that lead SPY? | By more than 1% | Behind by more than 1% |
 
 ## Files
 
-| File | Job | Build step |
-|---|---|---|
-| `whynot/data.py` | Get and clean past prices | 1 |
-| `whynot/factors.py` | Score the five factors | 2 |
-| `whynot/decision.py` | Make the decision and give the reason ("Why not?" panel) | 3 |
-| `whynot/risk.py` | Position size, stop-loss, overall loss limit | 4 |
-| `whynot/backtest.py` | Replay the past, with costs | 5 |
-| `whynot/checks.py` | Factor switches, overfitting meter, confidence level, luck test | 6 to 9 |
-| `app.py` | Dashboard | 10 |
-| `whynot/report.py` | Results and charts | 12 |
-| `data/` | Downloaded prices | |
-| `reports/` | Backtest report | |
-| `ONE_PAGER.md` | Design, limits and what was left out | 12 |
-| `AI_LOG.md` | How AI was used | all |
-
-Step 11 is the single final run on the unseen data.
-"# WhyNot" 
+| File | Job |
+|---|---|
+| `whynot/data.py` | Download, check and load the prices |
+| `whynot/factors.py` | Score the five factors |
+| `whynot/decision.py` | Make the decision and give the reason |
+| `whynot/risk.py` | Position size, stop-loss, overall loss limit |
+| `whynot/backtest.py` | Replay the past, with costs |
+| `whynot/checks.py` | Factor switches, overfitting meter, confidence level, luck test |
+| `whynot/final_test.py` | The single run on the newest 30% |
+| `whynot/report.py` | Write the backtest report |
+| `app.py` | The dashboard |
+| `reports/` | The report, and every day and trade with its reason |
+| `ONE_PAGER.md` | Design, limits and what was left out |
+| `AI_LOG.md` | How AI was used |
