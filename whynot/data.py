@@ -1,16 +1,11 @@
-"""Step 1: download, clean and load the past prices.
-
-Run this file once to download the prices:  .venv\\Scripts\\python -m whynot.data
-"""
 from pathlib import Path
-
 import pandas as pd
 import yfinance as yf
 
 DATA_FOLDER = Path(__file__).parent.parent / "data"
-TICKERS = {"spy": "SPY", "vix": "^VIX"}  # our file name: Yahoo's code
+TICKERS = {"spy": "SPY", "vix": "^VIX", "hyg": "HYG", "ief": "IEF", "rsp": "RSP"} # filename
 START = "2015-01-01"
-END = "2026-12-25"  # Yahoo stops the day before this. Fixed, so everyone gets the same days.
+END = "2026-12-25"  
 PRICE_COLUMNS = ["Open", "High", "Low", "Close"]
 
 
@@ -53,12 +48,16 @@ def save_data():
 
 
 def load_data():
-    """Return one table: SPY's prices plus the VIX close, for days that have both."""
-    spy = pd.read_csv(DATA_FOLDER / "spy.csv", index_col="Date", parse_dates=True)
-    vix = pd.read_csv(DATA_FOLDER / "vix.csv", index_col="Date", parse_dates=True)
-    return spy.join(vix["Close"].rename("VIX"), how="inner")
+    """Return one table: SPY's prices plus the VIX, HYG, IEF and RSP closes."""
+    table = pd.read_csv(DATA_FOLDER / "spy.csv", index_col="Date", parse_dates=True)
+    for name in ["vix", "hyg", "ief", "rsp"]:
+        other = pd.read_csv(DATA_FOLDER / f"{name}.csv", index_col="Date", parse_dates=True)
+        table = table.join(other["Close"].rename(name.upper()), how="inner")
+    return table
 
 
 if __name__ == "__main__":
     save_data()
-    print(f"Days with both SPY and VIX: {len(load_data())}")
+    print(f"Days with all five: {len(load_data())}")
+
+
