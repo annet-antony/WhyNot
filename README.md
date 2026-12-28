@@ -75,6 +75,5 @@ Yahoo adjusts old prices after each new dividend. If you download the data later
 | `whynot/report.py` | Write the backtest report |
 | `app.py` | The dashboard |
 | `reports/` | The report, and every day and trade with its reason |
-| `demo/` | The demo video and its script |
 | `ONE_PAGER.md` | Design, limits and what was left out |
 | `AI_LOG.md` | How AI was used |
