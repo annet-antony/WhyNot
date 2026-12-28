@@ -29,7 +29,9 @@ Five factors each give +1, 0 or -1, and the total gives one decision with its re
 
 ## AI log
 
-What I used AI (Claude) for: it suggested the plan, the factors to consider, the cut-offs and the risk values, and wrote and debugged the code. I added the factors, decision, backtest and checks code step by step and ran it.
+What I used AI (Claude) for:  it suggested the how to do plan, what are the factors need to be consider, cut
+offs and risk values, and debugging the code. I added the factors, decision, backtest and checks code step 
+by step and ran it. 
 
 | What AI got wrong | What I changed or rejected |
 |---|---|
