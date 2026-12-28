@@ -5,7 +5,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from whynot import backtest, checks, risk
+from whynot import backtest, checks, data, risk
 from whynot.decision import MEANINGS
 
 NAMES = {"trend": "Trend", "volatility": "Volatility", "bonds": "Bond market worry",
@@ -32,9 +32,11 @@ STYLE = """<style>
 </style>"""
 
 
-@st.cache_data
+@st.cache_data(show_spinner="Getting the prices and running the backtest...")
 def load_results():
     """Run the backtest once and remember it, so the page stays fast."""
+    if not all((data.DATA_FOLDER / f"{name}.csv").exists() for name in data.TICKERS):
+        data.save_data()  # a new copy, such as the online one, has no prices yet
     prices, scores = checks.older_data()
     days, trades = backtest.run_backtest(prices, scores)
     return prices, scores, days, trades
@@ -131,11 +133,20 @@ def show_results(older_prices, days, trades):
              yaxis_tickprefix="$", yaxis_tickformat=",")
 
 
+def on_my_computer():
+    """True when the dashboard runs locally, False when it is online."""
+    return (st.context.url or "http://localhost").startswith(("http://localhost", "http://127.0.0.1"))
+
+
 def show_switches(prices, scores):
     """Turn factors off and compare. Every new version is counted by the overfitting meter."""
     with card("switches", "Factor switches"):
-        st.write("Turn factors off, then press the button. **Each new combination counts as "
-                 "one more version tried** in the overfitting meter.")
+        if on_my_computer():
+            st.write("Turn factors off, then press the button. **Each new combination counts as "
+                     "one more version tried** in the overfitting meter.")
+        else:
+            st.write("Turn factors off, then press the button. Tests by online visitors are not "
+                     "added to the overfitting meter, which counts the versions tried while building.")
         with st.form("switches", border=False):
             switches = {factor: column.toggle(name, value=True)
                         for column, (factor, name) in zip(st.columns(5), NAMES.items())}
@@ -149,7 +160,8 @@ def show_switches(prices, scores):
             label = f"{', '.join(off)} off"
             table = pd.DataFrame({"all five": checks.summarise(prices, scores),
                                   label: checks.summarise(prices, changed)}).T
-            checks.log_switches(table)
+            if on_my_computer():  # online visitors must not change my count of versions
+                checks.log_switches(table)
             for name, row in table.iterrows():
                 panel(name.capitalize(), f"Largest drop {row['largest_drop']:.1f}%, owned SPY on "
                       f"{row['days_owned']:.0f}% of days, {row['trades']:.0f} trades",
@@ -186,7 +198,13 @@ def show_luck(trades):
 
 st.set_page_config(page_title="WhyNot", layout="wide")
 st.html(STYLE)
-prices, scores, days, trades = load_results()
+try:
+    prices, scores, days, trades = load_results()
+except Exception as problem:  # Yahoo sometimes refuses or limits downloads
+    print(f"Could not load the prices: {problem!r}")
+    st.error("The prices could not be loaded from Yahoo Finance. Please wait a minute and try again.")
+    st.button("Try again")
+    st.stop()
 older_prices = prices.loc[scores.index]
 first, last = scores.index[0].date(), scores.index[-1].date()
 
